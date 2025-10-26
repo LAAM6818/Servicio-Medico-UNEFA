@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\Proyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|C:\\Users\\Admin\\source\\repos\\Proyecto\\presentacion\\vistas\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|solutionrelative:presentacion\\vistas\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|C:\\Users\\Admin\\source\\repos\\Proyecto\\presentacion\\vistas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|solutionrelative:presentacion\\vistas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|c:\\users\\admin\\source\\repos\\proyecto\\presentacion\\vistas\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|solutionrelative:presentacion\\vistas\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|c:\\users\\admin\\source\\repos\\proyecto\\presentacion\\validaciones\\validaciondecampos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|solutionrelative:presentacion\\validaciones\\validaciondecampos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|c:\\users\\admin\\source\\repos\\proyecto\\presentacion\\vistas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF14BAE7-CDF5-4A6D-A178-E3D0FFD1924B}|PRESENTACION\\PRESENTACION.csproj|solutionrelative:presentacion\\vistas\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Registro.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Registro.cs",
+              "RelativeDocumentMoniker": "PRESENTACION\\Vistas\\Registro.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Registro.cs",
+              "RelativeToolTip": "PRESENTACION\\Vistas\\Registro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T04:07:10.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Registro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Registro.cs",
+              "RelativeDocumentMoniker": "PRESENTACION\\Vistas\\Registro.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Registro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PRESENTACION\\Vistas\\Registro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T03:54:35.861Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Login.cs",
+              "RelativeDocumentMoniker": "PRESENTACION\\Vistas\\Login.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Login.cs",
+              "RelativeToolTip": "PRESENTACION\\Vistas\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T02:08:24.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ValidacionDeCampos.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Validaciones\\ValidacionDeCampos.cs",
+              "RelativeDocumentMoniker": "PRESENTACION\\Validaciones\\ValidacionDeCampos.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Validaciones\\ValidacionDeCampos.cs",
+              "RelativeToolTip": "PRESENTACION\\Validaciones\\ValidacionDeCampos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T02:08:11.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Login.cs",
+              "RelativeDocumentMoniker": "PRESENTACION\\Vistas\\Login.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\Proyecto\\PRESENTACION\\Vistas\\Login.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PRESENTACION\\Vistas\\Login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:52:06.738Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
